@@ -31,6 +31,8 @@ Discovery distinguishes known, scanned and explored systems. Entering a system m
 
 ## Points of interest
 
+<img width="374" height="253" alt="image" src="https://github.com/user-attachments/assets/e412637c-e6aa-407e-b856-486d792c85c3" />
+
 **In development.** Space between systems is intended to contain more than empty transit routes. Discoverable locations may include rogue bodies, wrecks, derelicts, hidden installations and pirate havens. Temporary sites can be instantiated near players rather than continuously simulated everywhere; permanent sites are intended to remain discoverable.
 
 Initial recoverable contacts include wrecks from destroyed NPC ships, drifting asteroids and comets. Local resource contacts have finite lifetimes outside sensor range, with selection or extraction extending their availability. Their mass affects resource yield. Global persistent POI populations remain planned.
