@@ -15,6 +15,8 @@ Autopilot complements direct flight, allowing travel toward selected objects or 
 
 ## Relativistic Drive
 
+<img width="420" height="375" alt="image" src="https://github.com/user-attachments/assets/c788baee-e806-40ed-91ac-33c50b554380" />
+
 The R-Drive enables rapid travel within and between systems. It requires a spool-up period (nominally five seconds), and gravity wells restrict its use. Travel speed changes between interstellar and in-system conditions. Actual speeds, spool and cooldown depend on ship specifications, upgrades and reactor allocation; there is no universal speed multiplier.
 
 Jump gates provide an alternative network of connected routes. Players can travel independently of gates, while UniCom naval fleets are intended to use them exclusively. Hidden wormholes connect distant locations; traversing one is intended to chart both endpoints.
