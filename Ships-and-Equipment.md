@@ -4,6 +4,8 @@ Ships are the central unit of player progression. A **Ship Type** identifies a b
 
 ## Ship types
 
+<img width="240" height="404" alt="image" src="https://github.com/user-attachments/assets/da4b0178-e1df-403c-9c4a-0bd2fcf1dd77" />
+
 | Type | Role |
 | --- | --- |
 | Shuttle | Small, adaptable multipurpose craft |
