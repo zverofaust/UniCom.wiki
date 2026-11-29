@@ -2,6 +2,8 @@
 
 **Implemented — prototype geography and traffic.** UniCom takes place in a seeded, procedurally generated galaxy. The seed determines the arrangement of systems, while the central Sector 001 provides a shared geographic reference. The intended generator supports 1–999 stars and either a central start or a start near a station in the Mids or Rim.
 
+<img width="488" height="486" alt="image" src="https://github.com/user-attachments/assets/ab2e23e6-46ee-4fb5-8ac2-529963779523" />
+
 ## Galactic geography
 
 | Region | Noncentral sectors | Character |
