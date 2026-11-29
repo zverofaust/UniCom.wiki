@@ -23,6 +23,8 @@ Jump gates provide an alternative network of connected routes. Players can trave
 
 ## Sensors, starmap and discovery
 
+<img width="238" height="199" alt="image" src="https://github.com/user-attachments/assets/e4fc9158-821d-4c80-a50a-dc3af37572f5" />
+
 The local sensor display shows nearby contacts and celestial geography. The starmap provides the larger galactic view, including regions, sectors and discovered infrastructure. The expanded sensor view supports ship-relative panning; selected contacts provide contextual information and actions.
 
 Discovery distinguishes known, scanned and explored systems. Entering a system marks it explored and reveals connected star names. Unknown stars use neutral symbols. Trade leads can reveal a system without exploring it. Stations and gates are intended to become charted on visitation. Discovery currently exists in memory rather than durable saves.
