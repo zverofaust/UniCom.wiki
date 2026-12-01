@@ -12,6 +12,8 @@ Even within combat, raw firepower tells only part of the story. Weapon tracking,
 
 ### Shuttles
 
+<img width="267" height="66" alt="image" src="https://github.com/user-attachments/assets/9e58ce23-88ef-47a2-a35d-cdd41b2a04bd" />
+
 Shuttles are inexpensive personal spacecraft with limited operational capabilities. Although most players will eventually graduate to larger vessels, shuttles are not necessarily obsolete once more expensive ships become available. Their mobility, low replacement cost and small physical profiles can make them useful for reconnaissance, courier work and activities where risking a more valuable ship would be undesirable.
 
 The differences between shuttles are surprisingly meaningful. A player interested in accumulating wealth through commerce should probably make a very different first purchase from someone interested in pursuing a criminal or military career.
