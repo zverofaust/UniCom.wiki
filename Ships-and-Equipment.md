@@ -4,10 +4,6 @@ Ships are the central unit of player progression. A **Ship Type** identifies a b
 
 ## Ship types
 
-<img width="240" height="404" alt="image" src="https://github.com/user-attachments/assets/da4b0178-e1df-403c-9c4a-0bd2fcf1dd77" />
-
-## Ships
-
 UniCom features 35 standard ship designs across eight ship types. Although larger ships generally offer greater durability, firepower and operational capacity, ship progression is not intended to be strictly linear. There is no definitive endgame ship, nor is the most expensive vessel necessarily the most desirable.
 
 A successful merchant might measure a ship's effectiveness by how much money it earns per hour rather than how much cargo it carries. An explorer might prioritize R-Drive performance and auxiliary module capacity over almost everything else. A pirate might prefer a relatively inexpensive frigate capable of disabling and capturing commercial vessels over a battleship capable of destroying them outright.
