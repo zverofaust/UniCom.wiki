@@ -242,36 +242,42 @@ The Dreadnought is the conceptual opposite of the Valiant. Rather than attemptin
 The Dreadnought is arguably the more practical battleship for independent combat operations. Its broadside configuration and defensive weapon coverage make it less susceptible to the kinds of maneuvering tactics that can render the Valiant's primary armament ineffective. Nevertheless, its dependence on relatively short-range plasma weapons makes it vulnerable to opponents that can continually maintain distance. Neither battleship is inherently superior to the other: their effectiveness depends heavily on the nature of the engagement, the composition of supporting fleets and the ability of their pilots to exploit their respective strengths.
 
 ### Transports
+<img width="325" height="114" alt="image" src="https://github.com/user-attachments/assets/46f46da2-b155-412a-b916-d7b5d3eda0a1" />
 
 Transports offer substantially greater cargo capacity than conventional spacecraft of comparable operational cost. For players primarily interested in commerce, purchasing a transport may represent a much more meaningful progression milestone than purchasing a larger military vessel.
 
 However, cargo capacity should not be the only consideration. Travel time, equipment compatibility, route safety and the value of the commodities being carried all influence a transport's profitability. A ship that carries slightly less cargo but can complete journeys more quickly or survive more dangerous routes may ultimately prove to be the better investment.
 
 #### Zeppelin — Fast Bulk Transport
+<img width="55" height="97" alt="image" src="https://github.com/user-attachments/assets/825e9f72-07b6-4af7-bf3e-c3bbdc3df3a7" />
 
 The Zeppelin combines the largest cargo hold of any transport with excellent conventional speed and respectable defensive armament. Its specialization in volatile cargo further enhances its potential as a commercial vessel.
 
 It is particularly attractive for established, relatively safe trade routes where rapid turnaround and cargo volume are more important than survivability. Its weaker durability and less impressive interstellar performance make it less universally attractive than its cargo capacity might suggest. A merchant conducting primarily local commerce may find the Zeppelin exceptional, while someone regularly traveling between distant or dangerous systems may prefer a more resilient or adaptable vessel.
 
 #### Mule — Economy Transport
+<img width="51" height="93" alt="image" src="https://github.com/user-attachments/assets/6e340aaa-3d60-47a4-9d51-52b0b0a01371" />
 
 The Mule is the commercial equivalent of the Cherub: a relatively uncomplicated vessel whose principal appeal is accessibility. Its cargo capacity represents a substantial improvement over conventional small spacecraft, but it lacks auxiliary module slots and possesses few characteristics that make it particularly desirable compared with more sophisticated transports.
 
 This does not necessarily make the Mule a poor investment. For a player attempting to accumulate capital, spending less on a ship and retaining more money with which to purchase commodities can be a considerable advantage. The Mule is most attractive as an inexpensive commercial workhorse rather than a long-term platform for specialized operations. Its value depends more heavily on acquisition cost than almost any other transport.
 
 #### Pellion — Utility Transport
+<img width="50" height="80" alt="image" src="https://github.com/user-attachments/assets/57e6dec4-7b5e-4cfb-afa3-1522a0541fe8" />
 
 The Pellion is the most interesting transport for players whose commercial activities extend beyond purchasing commodities at one station and selling them at another. Its two auxiliary module slots allow it to combine equipment capabilities that are unavailable to other transports, while its respectable mobility and defensive armament make it a reasonably capable independent vessel.
 
 A Pellion configured for mining or salvage can generate its own cargo rather than relying exclusively on market transactions. Alternatively, equipment intended to locate profitable markets, conceal illicit activities or assist in exploration can open up entirely different commercial opportunities. Its smaller cargo hold is a meaningful disadvantage for conventional bulk trading, but potentially irrelevant to players whose profits depend more on how they acquire their cargo than how much of it they can carry.
 
 #### Patrician — Armored Transport
+<img width="50" height="101" alt="image" src="https://github.com/user-attachments/assets/35446c63-cb8d-468e-b7a4-bb457282ce34" />
 
 The Patrician sacrifices some speed and equipment flexibility in exchange for the best durability of any conventional civilian transport. Its defensive weapon arrangement is particularly appropriate for a vessel attempting to escape rather than defeat its attackers.
 
 Its value becomes increasingly apparent when carrying expensive cargo through hazardous territory. Losing a single shipment can erase the profits from numerous successful journeys, making survivability an important economic consideration rather than merely a combat statistic. The Patrician is consequently an attractive choice for merchants who regularly operate outside secure trade routes, although players conducting relatively safe local commerce will probably derive greater value from the Zeppelin.
 
 #### Herakles — Government Transport
+<img width="45" height="93" alt="image" src="https://github.com/user-attachments/assets/37b8d4d2-ba52-4fb5-90ab-4b2d03614ac0" />
 
 The Herakles is the official UniCom transport and is substantially better protected than its civilian counterparts. Its heavier conventional armament and reinforced construction make it considerably more dangerous to attack than an ordinary commercial vessel.
 
@@ -284,18 +290,21 @@ Freighters represent the largest conventional commercial spacecraft, but their r
 Their enormous cargo capacity also creates considerable financial exposure. A fully laden freighter can represent a substantial investment in both the ship itself and its cargo, making route planning, threat avoidance and equipment selection increasingly important.
 
 #### Startrotter — Fast Commercial Freighter
+<img width="101" height="174" alt="image" src="https://github.com/user-attachments/assets/65c2004c-a57b-400e-87a5-cc5d6d44f6a4" />
 
 The Startrotter is arguably the most versatile conventional commercial freighter. Its combination of substantial cargo capacity, excellent travel performance, respectable defensive armament and two auxiliary module slots makes it an attractive platform for merchants undertaking frequent or lengthy journeys.
 
 Although the Providence carries more cargo, the Startrotter may be able to complete enough additional journeys to compensate for that difference. Its passenger specialization further distinguishes it from conventional bulk freighters. It also offers interesting potential for large-scale smuggling operations, where mobility and equipment flexibility may be considerably more valuable than maximizing the capacity of an individual shipment. For players who want a large commercial vessel without sacrificing too much operational independence, the Startrotter is an exceptionally compelling choice.
 
 #### Providence — Heavy Bulk Freighter
+<img width="103" height="162" alt="image" src="https://github.com/user-attachments/assets/1afb1c06-bfa0-4da8-b233-cae4c690546f" />
 
 The Providence is the definitive bulk commodity freighter. It possesses the largest conventional cargo hold in UniCom and is capable of generating enormous revenue when operating between sufficiently profitable markets. Its omnidirectional defensive weapons and guided armament provide useful protection, although its limited mobility makes escaping a determined attacker considerably more difficult.
 
 Its effectiveness depends heavily on the quality and safety of the trade routes available to its owner. A large cargo hold is of limited value if markets cannot supply enough commodities to fill it or cannot purchase them without depressing prices. Likewise, the financial consequences of losing a fully laden Providence can be considerable. It is an exceptional ship for established merchants with sufficient working capital and reliable commercial intelligence, but not necessarily the most sensible first freighter for someone still experimenting with profitable routes.
 
 #### Hanuman — Specialist Freighter
+<img width="89" height="136" alt="image" src="https://github.com/user-attachments/assets/e4bd07ac-ae2b-4e00-9a30-ffc40d8d9899" />
 
 The Hanuman is perhaps the least conventional freighter in UniCom. Its cargo capacity is considerably smaller than that of its competitors, but it compensates with three auxiliary module slots, excellent R-Drive performance and unique Transwarp compatibility. Judging it purely as a bulk cargo vessel would largely miss the point of its design.
 
