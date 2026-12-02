@@ -34,8 +34,6 @@ Each colony has an independent chance of generating an orbital station: 25% for 
 
 Station archetypes are selected using weighted probabilities influenced by the classification of their parent planet or moon. Agricultural Stations, for example, are considerably more likely to appear around temperate or oceanic planets, while Volatile Extraction Plants and Fuel Refineries are favoured around certain planetary types and moons of gas giants.
 
-### Economy
-
 Every station generates its own commodity market, with finite buy and sell orders, randomized prices and inventory quantities influenced by colonial development. Stations cannot simultaneously buy and sell the same commodity. Stock gradually replenishes, orders expire and new orders are generated during gameplay. Station archetype and colony level also determine the availability of hangars, ships, upgrades, equipment modules and other services. These economic differences provide the foundation for civilian shipping routes and player trading opportunities.
 
 ## Politics
