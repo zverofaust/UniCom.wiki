@@ -22,15 +22,15 @@ Colonization is then generated across connected systems. Rocky planets and moons
 
 Each colony has an independent chance of generating an orbital station: 25% for Level 1 colonies, 50% for Level 2 colonies and 100% for Level 3 or higher, provided a suitable orbital position can be found. This allows systems to contain multiple stations with distinct economic functions. There are nine conventional station archetypes:
 
-- Mining Stations export Raw Materials and primarily import Fuel and Provisions.
-- Volatile Extraction Plants export Volatiles and import Fuel and Provisions.
-- Manufacturing Facilities export Manufactured Goods and import Raw Materials and Fuel.
-- High-Tech Manufacturing Facilities export Advanced Components and import Manufactured Goods and Raw Materials.
-- Fuel Refineries export Fuel and import Volatiles.
-- Agricultural Stations export Provisions and import Manufactured Goods and Fuel.
-- Shipyards specialize in ship sales, equipment and upgrades, importing Manufactured Goods and Advanced Components.
-- Research Outposts import Advanced Components and Provisions and provide specialized equipment and upgrades.
-- Commercial Hubs have less specialized commodity markets and provide banking services.
+- **Mining Stations** export Raw Materials and primarily import Fuel and Provisions.
+- **Volatile Extraction Plants** export Volatiles and import Fuel and Provisions.
+- **Manufacturing Facilities** export Manufactured Goods and import Raw Materials and Fuel.
+- **High-Tech Manufacturing Facilities** export Advanced Components and import Manufactured Goods and Raw Materials.
+- **Fuel Refineries** export Fuel and import Volatiles.
+- **Agricultural Stations** export Provisions and import Manufactured Goods and Fuel.
+- **Shipyards** specialize in ship sales, equipment and upgrades, importing Manufactured Goods and Advanced Components.
+- **Research Outposts** import Advanced Components and Provisions and provide specialized equipment and upgrades.
+- **Commercial Hubs** have less specialized commodity markets and provide banking services.
 
 Station archetypes are selected using weighted probabilities influenced by the classification of their parent planet or moon. Agricultural Stations, for example, are considerably more likely to appear around temperate or oceanic planets, while Volatile Extraction Plants and Fuel Refineries are favoured around certain planetary types and moons of gas giants.
 
