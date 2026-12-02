@@ -14,7 +14,7 @@ Eight types of stars are generated according to weighted probabilities: Red Dwar
 
 ## Civilization
 
-After stellar generation, an interconnected network of Jump Bridges is generated using a minimum spanning tree, supplemented by additional connections between nearby systems to introduce loops, shortcuts and alternative routes. Each connection generates two physical Jump Bridges near the outer boundaries of their respective systems, preferably facing towards the destination system. A proportion of systems are deliberately excluded from this network, with approximately 70% of isolated systems allocated to the Rim, 25% to the Mids and 5% to the Core. Neutron Stars and Protostars receive higher priority for isolation. Connected systems receive procedural names, while isolated systems receive numerical designations such as Uncharted-037. Players can travel between any systems using their ship's FTL drive regardless of Jump Bridge connectivity.
+After stellar generation, an interconnected network of Jump Bridges is generated using a minimum spanning tree, supplemented by additional connections between nearby systems to introduce loops, shortcuts and alternative routes. Each connection generates two physical Jump Bridges near the outer boundaries of their respective systems, preferably facing towards the destination system. A proportion of systems are deliberately excluded from this network, with approximately 70% of isolated systems allocated to the Rim, 25% to the Mids and 5% to the Core. Neutron Stars and Protostars are always isolated from the network. Connected systems receive procedural names, while isolated systems receive numerical designations such as Uncharted-037. Players can travel between any systems using their ship's FTL drive regardless of Jump Bridge connectivity.
 
 Colonization is then generated across connected systems. Rocky planets and moons, excluding extreme Class-Y worlds, undergo a 50% initial colonization eligibility roll followed by a regionally weighted development roll. Colonies have five economic development levels, with higher-level colonies concentrated towards the Core and lower-level colonies more common towards the Rim. The Rim cannot naturally generate Level 4 or 5 colonies, while Unity Prime is always Level 5. Isolated systems do not generate colonies.
 
@@ -40,9 +40,9 @@ Every station generates its own commodity market, with finite buy and sell order
 
 ### The United Commonwealth
 
-The United Commonwealth, or UniCom for short, is the dominant political power in the game, and serves simultaneously as an antagonistic police force, benefactor and source of unique missions and rewards for players. There are four primary agencies within UniCom:
+The United Commonwealth (UniCom for short) is the dominant political power in the game, and serves simultaneously as an antagonistic police force, protective benefactor and source of unique missions and rewards for players. There are four primary agencies within UniCom:
 
-* PACE (Port Authority & Customs Enforcement) keeps on the lookout for smuggling operations, black marketeering and other economic crimes.
+* PACE (Port Authority & Customs Enforcement) anti-smuggling, contraband and commerce enforcers.
 * ComSec (Commonwealth Security) patrols systems, guards stations and other infrastructure and responds to security threats and criminal incidents.
 * UCN (United Commonwealth Navy) function as the military might of UniCom, operating the largest ships and able to bring extremely powerful forces to bear.
 
