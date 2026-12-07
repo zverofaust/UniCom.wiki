@@ -1,6 +1,6 @@
 # Welcome to UniCom
 
-**UniCom** is a space role-playing sandbox in development, inspired by Trade Wars. It combines direct, top-down spacecraft control with a finite economy, exploration, tactical combat and an AI-controlled galactic authority. The long-term goal is a persistent multiplayer universe supporting dozens of players per server, each operating one active ship.
+**UniCom** is a space role-playing sandbox in development, inspired by Trade Wars. It combines direct, top-down spacecraft control with a finite economy, exploration, tactical combat and an AI-controlled galactic authority.
 
 Rather than commanding an empire or accumulating fleets, players make their way through the galaxy as individual captains. A modest shuttle can become a livelihood; a specialized freighter, explorer or warship represents a substantial investment. Trading, discovering opportunities, recovering resources and surviving encounters are intended to be equally meaningful ways of progressing.
 
